@@ -236,7 +236,7 @@ Databases can be migrated using [Lift and Shift](https://aws.amazon.com/products
   - MariaDB
   - Oracle DB
   - MSSQL Server
-- Supports existing database features and provides auto patch, backups, recovery, failovers, failovers, disatser recovery
+- Supports existing database features and provides auto patch, backups, recovery, failovers, disaster recovery
 
 ### Aurora
 - Managed MySQL and PostgreSQL Database
